@@ -1,2 +1,4 @@
 
 	Test document
+	
+	Type some text
